@@ -1,0 +1,16 @@
+# Ignore the dataset folder
+fabric_data/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore saved model weights
+*.h5
+*.keras
+saved_models/
+
+# Ignore virtual environments
+venv/
+env/
+.DS_Store
