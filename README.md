@@ -1,4 +1,4 @@
-# Fabric Classier: Fine-Grained Image Classification
+# Fabric Classifier: Fine-Grained Image Classification
 
 ## Overview
 This project uses a Convolutional Neural Network via Transfer Learning(ResNet50) to classify fabrics based on macro-textures.
