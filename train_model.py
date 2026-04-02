@@ -57,3 +57,5 @@ model.compile(optimizer=tf.keras.optimizers.Adam(learning_rate=0.001),
 
 print("Starting training...")
 model.fit(train_ds, validation_data=val_ds, epochs=10)
+model.save('fabric_model.keras')
+print("Model saved as fabric_model.keras!")
